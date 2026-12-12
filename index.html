@@ -7,8 +7,8 @@
   <meta name="msvalidate.01" content="1403552B40EDDAD1125E5B43D2D49364" />
   <meta name="author" content="Huteng Dai">
   <title>Huteng Dai</title>
-  <meta name="description" content="Huteng Dai">
-  <meta name="keywords" content="Huteng Dai,linguistics,Rutgers,phonology,phonetics,computational linguistics">
+  <meta name="description" content="Huteng Dai, Assistant Professor of Linguistics at the University of Michigan. Computational linguistics and phonology: memory, learning biases, and language models.">
+  <meta name="keywords" content="Huteng Dai,linguistics,University of Michigan,computational linguistics,phonology,memory,language acquisition,language models">
   <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
   <script defer src="js/fontawesome-all.js"></script>
   <link rel="stylesheet" href="stylesheets/font-awesome.min.css">
@@ -37,20 +37,13 @@
     h2.section-title small{font-family:var(--sans);font-size:.75rem;font-weight:400;color:var(--fg2);margin-left:.5rem;text-transform:none}
     .kaiti{font-family:'LXGW WenKai','KaiTi','楷体','Kaiti SC','STKaiti','华文楷体',serif;font-size:16px;line-height:1.5}
     .bio p{margin-bottom:.8rem}
+    .bio p.lead-in{margin-bottom:.25rem}
+    .questions{margin:0 0 .8rem 1.4rem}
+    .questions li{padding:.1rem 0}
     .bio a{border-bottom:1px solid rgba(44,95,74,.25);transition:border-color .15s}
     .bio a:hover{border-bottom-color:var(--accent)}
     .affil-line{font-size:.82rem;color:var(--fg2);line-height:1.6;margin-bottom:0}
     .affil-line a{color:var(--accent);border-bottom:none}
-    .principles{list-style:none;counter-reset:principle;margin:.9rem 0}
-    .principles li{counter-increment:principle;display:flex;gap:.7rem;align-items:baseline;padding:.32rem 0;line-height:1.6;color:var(--fg)}
-    .principles li::before{content:counter(principle,upper-roman) '.';flex-shrink:0;min-width:1.6rem;text-align:right;font-size:.8rem;font-weight:600;color:var(--accent);opacity:.55}
-    .principles-reveal summary{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;color:var(--accent);cursor:pointer;list-style:none;padding:.2rem 0}
-    .principles-reveal summary::-webkit-details-marker{display:none}
-    .principles-reveal summary::before{content:'▸';font-size:.75rem;transition:transform .15s}
-    .principles-reveal[open] summary::before{transform:rotate(90deg)}
-    .keyword-row{display:flex;gap:.5rem;flex-wrap:wrap}
-    .keyword{font-size:.9rem;font-weight:500;padding:.35rem .9rem;border-radius:20px;background:var(--accent-light);color:var(--accent);border:1px solid #c4d9cc;transition:all .15s;display:inline-block}
-    a.keyword:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
     .activity-list{list-style:none}
     .activity-list li{padding:.5rem 0;border-bottom:1px solid rgba(0,0,0,.04);font-size:.92rem;display:flex;gap:.8rem;align-items:baseline}
     .activity-list li:last-child{border-bottom:none}
@@ -92,43 +85,21 @@
 
   <section class="bio">
     <p>My name is Huteng Dai ([xu˨˩ tʰəŋ˧˥ tai˥˨] ≈ <i>who-tongue dye</i>; <a href="https://www.pinterest.com/pin/281826889168185122/">meaning</a>). I'm an assistant professor in computational linguistics &amp; phonology at the <a href="https://lsa.umich.edu/linguistics">U‑M Linguistics Department</a>.</p>
-  </section>
-
-  <section>
-    <h2 class="section-title">Research Interests</h2>
-    <div class="keyword-row">
-      <span class="keyword">Memory</span>
-      <a href="https://www.ling.upenn.edu/courses/ling5700/" class="keyword">Acquisition</a>
-      <span class="keyword">Interpretability</span>
-      <span class="keyword">Language Models</span>
-      <a href="files/flt.pdf" class="keyword">Formal Language Theory</a>
-
-    </div>
-  </section>
-
-  <section class="bio">
-    <p>My research focuses on how language is learned from noisy real-world data by humans and machines. I take a principle-centered approach to cognitive science and computational linguistics (<a href="https://www.colorado.edu/ics/sites/default/files/attached-files/92-08.pdf">Smolensky et al. 1992</a>), building on a few first principles.</p>
-
-    <details class="principles-reveal">
-      <summary>See the principles</summary>
-      <ul class="principles">
-        <li>Language makes infinite use of finite means.</li>
-        <li>Working memory has finite capacity.</li>
-        <li>Language processing is predictive.</li>
-        <li>Generalization is formed over distributed representations, e.g. phonological features.</li>
-        <li>Learning must be possible from small datasets.</li>
-        <li>&hellip;</li>
-      </ul>
-
-      <p style="margin:.9rem 0">What I study is the class of theories and models of learning these principles point to: memory-bounded and incrementally predictive, symbolic in structure yet distributed in representation&mdash;properties that constitute the inductive biases that make learning possible.</p>
-    </details>
+    <p>My research asks which bounds on representation and computation allow children to acquire grammar from limited input. I state these bounds as explicit theories in the form of interpretable computational models, and test the predictions of each theory against human data.</p>
+    <p class="lead-in">My current work focuses on:</p>
+    <ul class="questions">
+      <li>memory constraints on long-distance dependencies</li>
+      <li>learning from noisy and limited input</li>
+      <li>language models with human-like memory and learning biases</li>
+    </ul>
   </section>
 
   <section>
     <h2 class="section-title">News</h2>
     <ul class="activity-list">
 	<!-- <li><time datetime="2026-09">Fall 2026</time><span><a href="https://joselynrodriguez.com/" target="_blank" rel="noopener">Joselyn Rodriguez</a> will be joining us as a postdoc in computational linguistics and language acquisition. Welcome, Joselyn!</span></li> -->
-	<li><time datetime="2026-01">Winter 2026</time><span>Teaching LING 513 (Grad Phonology) and LING 702/CS 597/SI 565 (Language & Information).</span></li>
+	<li><time datetime="2026-09">Fall 2026</time><span>Teaching The Linguistics of Speech Recognition (LING 345).</span></li>
+	<li><time datetime="2026-01">Winter 2026</time><span>Teaching Grad Phonology (LING 513) and Language &amp; Information (LING 702/CSE 597/SI 565).</span></li>
       <li><time datetime="2026-01">Feb 2026</time><span>I created an interactive tool for doing phonology [<a href="https://hutengdai.com/phonology-lab.html" target="_blank" rel="noopener">link</a>].</span></li>
     </ul>
     <details class="older-news">
@@ -140,10 +111,10 @@
         <li><time datetime="2025-07">Jul 2025</time><span>Invited talk, The Education University of Hong Kong [<a href="https://gs.eduhk.hk/event-highlight/when-linguistics-meets-machine-learning/" target="_blank" rel="noopener">news</a>].</span></li>
         <li><time datetime="2025-05">May 2025</time><span>Paper "An Exception-Filtering Approach to Phonotactic Learning" published in <em>Phonology</em> [<a href="https://www.cambridge.org/core/journals/phonology/article/an-exceptionfiltering-approach-to-phonotactic-learning/58AECB02B7F59B91D4D4C974383F41B2" target="_blank" rel="noopener">article</a>] [<a href="https://drive.google.com/file/d/1FxV6LhFhtpxvIwiy6SlYkUHNs-7L9Xld/view?usp=sharing" target="_blank" rel="noopener">podcast</a>].</span></li>
         <li><time datetime="2025-01-11">Jan 2025</time><span>Invited talk, LSA organized session "Computational Models of Learnability and Acquisition of Morphology and Phonology."</span></li>
-        <li><time datetime="2025-01">Winter 2025</time><span>Teaching LING 702: Language &amp; Information.</span></li>
-        <li><time datetime="2025-01">Winter 2025</time><span>Teaching LING 123: The ABCs of Python.</span></li>
+        <li><time datetime="2025-01">Winter 2025</time><span>Teaching Language &amp; Information (LING 702).</span></li>
+        <li><time datetime="2025-01">Winter 2025</time><span>Teaching The ABCs of Python (LING 123).</span></li>
         <li><time datetime="2024-09">Fall 2024</time><span>Launching the Computation, Acquisition, and Processing (CAP) Lab [<a href="lab.html" target="_blank">website</a>]!</span></li>
-        <li><time datetime="2024-09">Fall 2024</time><span>Teaching "The Linguistics of Speech Recognition" at U-M.</span></li>
+        <li><time datetime="2024-09">Fall 2024</time><span>Teaching The Linguistics of Speech Recognition (LING 345) at U-M.</span></li>
         <li><time datetime="2024-09">Fall 2024</time><span>Serving as Area Chair of <a href="https://conll.org/" target="_blank">CoNLL 2024</a>.</span></li>
         <li><time datetime="2024-04">Apr 2024</time><span>Accepted a tenure-track assistant professor position at the University of Michigan, Ann Arbor [<a href="https://lsa.umich.edu/linguistics/news-events/all-news/recent-news/huteng-dai-to-join-u-m-linguistics-as-new-assistant-professor-of.html" target="_blank">link</a>]. Go Blue!</span></li>
         <li><time datetime="2023-10">Oct 2023</time><span>Tutorial "Doing Formal Language Theory" for <a href="https://rucll.github.io/mathling/" target="_blank">MathLing</a> [<a href="files/flt.pdf">slides</a>][<a href="https://tinyurl.com/2p99j4u7" target="_blank">code</a>].</span></li>
