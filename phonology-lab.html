@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Phonology Lab</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Charis+SIL:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f4f1;--bg2:#ebe7e0;--fg:#1e1a14;--fg2:#6b5e4e;--green:#2d7a3a;--red:#b5412a;--blue:#2e6b8a;--gold:#a67c28;--border:#cfc7ba;--card:#fdfcfa;--shadow:0 2px 12px rgba(30,26,20,.08);--radius:6px;--accent:#5b2e8f;--accent2:#7b4fb5}
+:root{--bg:#f6f4f1;--bg2:#ebe7e0;--fg:#1e1a14;--fg2:#6b5e4e;--green:#2d7a3a;--red:#b5412a;--blue:#2e6b8a;--gold:#a67c28;--border:#cfc7ba;--card:#fdfcfa;--shadow:0 2px 12px rgba(30,26,20,.08);--radius:6px;--accent:#5b2e8f;--accent2:#7b4fb5;--serif:Charter,'Bitstream Charter','XCharter','Charis SIL',Georgia,serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Crimson Pro',Georgia,serif;background:var(--bg);color:var(--fg);line-height:1.6}
+body{font-family:var(--sans);background:var(--bg);color:var(--fg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+header h1,section h2,section h3,.lab-btn{font-family:var(--serif)}
 .container{max-width:1100px;margin:0 auto;padding:0 1.5rem 2rem}
 
 /* === Top-level lab switcher === */
 .lab-switcher{display:flex;justify-content:center;gap:0;margin:1.5rem auto .5rem;max-width:520px}
-.lab-btn{flex:1;text-align:center;padding:.7rem 1.2rem;font-family:'Crimson Pro',serif;font-size:1.1rem;
+.lab-btn{flex:1;text-align:center;padding:.6rem 1.2rem;font-size:1.05rem;
   font-weight:700;cursor:pointer;border:2px solid var(--border);background:var(--bg2);color:var(--fg2);
   transition:all .2s;letter-spacing:.01em}
 .lab-btn:first-child{border-radius:var(--radius) 0 0 var(--radius)}
@@ -33,19 +34,19 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--bg);color:var(--fg
 .lab-panel[data-lab="ot"]{--accent:#5b2e8f;--accent2:#7b4fb5}
 
 header{text-align:center;padding:1.5rem 0 1rem;border-bottom:2px solid var(--accent);margin-bottom:1.5rem}
-header h1{font-size:2.2rem;font-weight:700;letter-spacing:-.02em;color:var(--accent)}
-header .sub{font-size:1rem;color:var(--fg2);margin-top:.2rem;font-style:italic}
+header h1{font-size:1.9rem;font-weight:700;color:var(--accent)}
+header .sub{font-size:.92rem;color:var(--fg2);margin-top:.2rem}
 
 section{margin-bottom:2rem}
-section h2{font-size:1.35rem;font-weight:600;color:var(--accent);border-bottom:1px solid var(--border);padding-bottom:.35rem;margin-bottom:.8rem}
-section h3{font-size:1.1rem;font-weight:600;color:var(--fg);margin:.8rem 0 .4rem}
+section h2{font-size:1.2rem;font-weight:700;color:var(--accent);border-bottom:1px solid var(--border);padding-bottom:.35rem;margin-bottom:.8rem}
+section h3{font-size:1.02rem;font-weight:700;color:var(--fg);margin:.8rem 0 .4rem}
 
 .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.3rem;box-shadow:var(--shadow);margin-bottom:1rem}
 textarea{width:100%;min-height:150px;font-family:'JetBrains Mono',monospace;font-size:.82rem;border:1px solid var(--border);border-radius:var(--radius);padding:.65rem;background:var(--bg);color:var(--fg);resize:vertical;line-height:1.5}
 textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 2px rgba(91,46,143,.12)}
 
 .btn-row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.6rem 0}
-button{font-family:'Crimson Pro',serif;font-size:.92rem;padding:.45rem 1.1rem;border-radius:var(--radius);border:1px solid var(--border);cursor:pointer;transition:all .15s;font-weight:600}
+button{font-family:var(--sans);font-size:.88rem;padding:.45rem 1.1rem;border-radius:var(--radius);border:1px solid var(--border);cursor:pointer;transition:all .15s;font-weight:600}
 button:hover{transform:translateY(-1px);box-shadow:0 2px 8px rgba(0,0,0,.1)}
 .btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}
 .btn-primary:hover{background:var(--accent2)}
@@ -69,7 +70,7 @@ table.ot th.unranked-border,table.ot td.unranked-border{border-left:2px dashed v
 
 .weights-display{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
 .weight-chip{background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:.25rem .7rem;font-size:.83rem;font-family:'JetBrains Mono',monospace}
-.weight-chip .name{font-family:'Crimson Pro',serif;font-weight:600;color:var(--accent)}
+.weight-chip .name{font-family:var(--sans);font-weight:600;color:var(--accent)}
 
 .slider-group{display:flex;align-items:center;gap:.5rem;margin:.35rem 0;flex-wrap:wrap}
 .slider-group label{min-width:85px;font-weight:600;font-size:.92rem}
@@ -83,14 +84,14 @@ table.ot th.unranked-border,table.ot td.unranked-border{border-left:2px dashed v
 .chart-wrap{position:relative;max-width:550px;margin:.8rem auto}
 canvas{max-width:100%}
 
-.info{font-size:.88rem;color:var(--fg2);font-style:italic;margin:.4rem 0}
+.info{font-size:.86rem;color:var(--fg2);margin:.4rem 0}
 .formula-block{background:var(--bg2);border-left:3px solid var(--accent);padding:.7rem .9rem;margin:.6rem 0;font-size:.9rem;font-family:'JetBrains Mono',monospace;line-height:1.65;border-radius:0 var(--radius) var(--radius) 0}
 
 .status{padding:.45rem .7rem;border-radius:var(--radius);font-size:.86rem;margin:.4rem 0}
 .status.ok{background:rgba(45,122,58,.1);color:var(--green);border:1px solid rgba(45,122,58,.25)}
 .status.err{background:rgba(181,65,42,.1);color:var(--red);border:1px solid rgba(181,65,42,.25)}
 
-select{font-family:'Crimson Pro',serif;font-size:.9rem;padding:.3rem .5rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card)}
+select{font-family:var(--sans);font-size:.88rem;padding:.3rem .5rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card)}
 
 .exercise-box{background:rgba(139,69,19,.05);border:1px dashed var(--accent);border-radius:var(--radius);padding:.8rem 1rem;margin:.6rem 0}
 .exercise-box h4{color:var(--accent);margin-bottom:.3rem}
